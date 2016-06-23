@@ -3,6 +3,7 @@
 
 ##下载
 [windows-64位下载地址](http://pan.baidu.com/s/1hsucksc "Maxim2.0-windows-64")
+
 [Mac-64下载地址](http://pan.baidu.com/s/1i5321eP "Mac-64下载地址")
 
 
