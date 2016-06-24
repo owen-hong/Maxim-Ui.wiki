@@ -3,6 +3,9 @@
 
 ##下载
 [windows-64位下载地址](http://pan.baidu.com/s/1hsucksc "Maxim2.2.1-windows-64")
+**Win10用户请安装在除C盘以外的位置，由于win10对C盘的读写是权限做了调整，需要管理员权限才能读写，所以这会导致Maxim在自动更新的时候没有权限读写C盘，自动更新 会失败。**
+
+
 
 [Mac-64下载地址](http://pan.baidu.com/s/1hrKQtIc "Mac-64下载地址")
 
