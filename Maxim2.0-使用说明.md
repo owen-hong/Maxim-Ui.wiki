@@ -4,7 +4,7 @@
 ##下载
 [windows-64位下载地址](http://pan.baidu.com/s/1hsucksc "Maxim2.2.1-windows-64")
 
-[Mac-64下载地址](http://pan.baidu.com/s/1hrKQtIc "Mac-64下载地址")
+[Mac-64下载地址](http://pan.baidu.com/s/1c20XOhq "Mac-64下载地址")
 
 
 ##安装
