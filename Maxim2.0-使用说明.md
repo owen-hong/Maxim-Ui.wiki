@@ -1,9 +1,12 @@
 ![](https://cloud.githubusercontent.com/assets/6466628/16037284/61743394-3252-11e6-821c-5514918ae88e.png)
 
 
-##下载
+##下载 Windows 
 [windows-64位下载地址](http://pan.baidu.com/s/1jIyeDRC "Maxim2.2.6-windows-64")
+[windows-64位下载地址](https://pan.baidu.com/s/1c1O2h3a "Maxim2.4.0-windows-64")
 
+
+##下载 Mac
 [Mac-64下载地址](http://pan.baidu.com/s/1jIKzq0A "Mac-64下载地址")
 
 
