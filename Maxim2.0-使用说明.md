@@ -70,7 +70,11 @@ windowns版本目前我们提供了64位系统打包版本成.exe版本，直接
 
 目前Maxim从2.0开始以后所有的更新都将采用自动更新，每次重启Maxim时候回去检查是否有新版本，如果有新版本将会提醒更新。更新只需点击“马上更新”即可在线更新到最新版，更新完成，重启Maxim即可。
 
-##下载地址
-[windows-64位下载地址](http://pan.baidu.com/s/1jIyeDRC "Maxim2.2.6-windows-64")
+##下载 Windows 
+[Maxim2.2.6-windows-64下载地址](http://pan.baidu.com/s/1jIyeDRC "Maxim2.2.6-windows-64")
 
+[Maxim2.4.0-windows-64下载地址](https://pan.baidu.com/s/1c1O2h3a "Maxim2.4.0-windows-64")
+
+
+##下载 Mac
 [Mac-64下载地址](http://pan.baidu.com/s/1jIKzq0A "Mac-64下载地址")
