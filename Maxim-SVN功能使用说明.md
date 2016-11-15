@@ -13,6 +13,7 @@ Maxim2.3.0开始支持SVN提交功能，用法其实与FTP是一样的，完成�
 ![](https://cloud.githubusercontent.com/assets/6466628/20296560/87f2a196-ab46-11e6-93dd-d0ba92658e01.png)
 
 直接到https://tortoisesvn.net/downloads.html下载相应的svn版本，安装的过程中只要勾选command line选项
+
 ![](https://cloud.githubusercontent.com/assets/6466628/20296588/be6c7f6c-ab46-11e6-9708-221fb4abdf81.png)
 
 ##请大胆更新SVN，不需要重启电脑，不用害怕，按照上面启动成功SVN后，即可飞快般使用Maxim svn功能了
