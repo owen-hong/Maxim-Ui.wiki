@@ -54,20 +54,8 @@ windowns版本目前我们提供了64位系统打包版本成.exe版本，直接
 ![](https://cloud.githubusercontent.com/assets/6466628/16037611/d70d6322-3253-11e6-92b2-6439a6ad24ea.png)
 
 ##自动更新机制
-![](https://cloud.githubusercontent.com/assets/6466628/16037624/e9cbc206-3253-11e6-95d6-cae8fb1b2cd1.png)
-
-![](https://cloud.githubusercontent.com/assets/6466628/16037641/fd03a6ae-3253-11e6-8ecb-f295a1a5fd0f.png)
-
-目前Maxim从2.0开始以后所有的更新都将采用自动更新，每次重启Maxim时候回去检查是否有新版本，如果有新版本将会提醒更新。更新只需点击“马上更新”即可在线更新到最新版，更新完成，重启Maxim即可。
-
-##下载 Windows 
-[Maxim2.2.6-windows-64下载地址](http://pan.baidu.com/s/1jIyeDRC "Maxim2.2.6-windows-64")
-
-[Maxim2.4.0-windows-64下载地址](https://pan.baidu.com/s/1c1O2h3a "Maxim2.4.0-windows-64")
-
-[Maxim2.4.8-windows-64下载地址](https://pan.baidu.com/s/1qXPzX7I "Maxim2.4.8-windows-64")
+![](https://cloud.githubusercontent.com/assets/6466628/20954483/ae7cc576-bc76-11e6-8e77-5a3a7b0bd4ef.png)
 
 
+目前Maxim从2.0开始以后所有的更新都将采用自动更新，每次重启Maxim时候回去检查是否有新版本，如果有新版本将会后台静默更新，更新后后会弹出更新内容提示，只需重启Maxim新版本即可生效
 
-##下载 Mac
-[Mac-2.4.7下载地址](https://pan.baidu.com/s/1ckRlPs "Mac-2.4.7下载地址")
