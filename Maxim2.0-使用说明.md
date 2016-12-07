@@ -38,12 +38,12 @@ windowns版本目前我们提供了64位系统打包版本成.exe版本，直接
 如果要使用上传各类服务器，需要先完善服务器配置信息。
 
 ###图片压缩
-![](https://cloud.githubusercontent.com/assets/6466628/16037574/a97c68b8-3253-11e6-959a-b0c41d76b071.png)
+![](https://cloud.githubusercontent.com/assets/6466628/20953782/c9c4477e-bc70-11e6-810a-5494b770f4ec.png)
 
 图片压缩目前去除了tinypng和优图的接口，使用本地算法：pngquant，jpegtran进行压缩，后续tinypng与优图压缩将会以工具箱的形式出现
 
 ###样式引用资源同步
-![](https://cloud.githubusercontent.com/assets/6466628/16037591/bc1e919e-3253-11e6-933c-e5357b4e2d3b.png)
+![](https://cloud.githubusercontent.com/assets/6466628/20953803/fab652c8-bc70-11e6-8421-f6e88f14c275.png)
 
 将样式中引用的资源,例如:FONT,SVG, JPEG, GIF, PNG等除雪碧图以外，只要是被样式引用到的资源都会同步到编译目录，并返回对应的提单路径。
 
