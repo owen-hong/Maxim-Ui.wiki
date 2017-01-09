@@ -1,17 +1,14 @@
 
 
 ##下载 Windows 
-百度云：
-[Maxim2.6.3-windows-64下载地址](https://pan.baidu.com/s/1dFIE2kh")
+[Maxim2.6.3-windows-64下载地址](http://maxim-1252924405.cossh.myqcloud.com/Maxim2.6.3.exe "Maxim2.6.3下载地址")
 
-微云：[Maxim2.6.3-windows-64下载地址](http://url.cn/43Px1wn)
 
 
 ##下载 Mac
-百度云：
-[Mac-2.4.7下载地址](https://pan.baidu.com/s/1ckRlPs "Mac-2.4.7下载地址")
 
-微云：[Mac-2.4.7下载地址](http://url.cn/43Pwi89)
+[Mac-2.4.7下载地址](http://maxim-1252924405.cossh.myqcloud.com/Maxim-Mac-Ui-2.4.7.dmg "Mac-2.4.7下载地址")
+
 
 ***
 
